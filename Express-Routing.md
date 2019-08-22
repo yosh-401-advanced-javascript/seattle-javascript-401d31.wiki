@@ -1,4 +1,4 @@
-With the inclusion of the Express 4.0 Router, we are given more flexibility than ever before in defining our routes. To recap, we can:
+THe summary from the readings of learn express router
 
 Use express.Router() multiple times to define groups of routes
 Apply the express.Router() to a section of our site using app.use()
